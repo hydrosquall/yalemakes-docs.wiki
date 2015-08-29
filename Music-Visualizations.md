@@ -1,3 +1,6 @@
+## In Context
+- [GIF DanceParty](http://creativejs.com/2013/08/gif-dance-party-yes-really/)
+
 ##Javascript (Browser Based)
 - [Party Mode](https://github.com/preziotte/party-mode)
 - [Roll Custom in d3](https://www.bignerdranch.com/blog/music-visualization-with-d3-js/)
@@ -5,9 +8,12 @@
 - [WaveSurfer](http://wavesurfer-js.org/)
 - [Do aDive](http://do.adive.in/music/)
 - [Sphere Thing- Polysonic](http://eddietree.github.io/polysonic/)
+- [Learn Javascript](http://conceptf1.blogspot.com/2013/11/best-resources-to-learn-javascript.html)
+
 
 ##WebGL
 - [Bouncing Cube](http://srchea.com/apps/sound-visualizer-web-audio-api-webgl/)
+- [Macobo](https://github.com/macobo/WebGL-Audio-Visualization)
 
 ##Piano Visuals
 - [MIDI Visualizer](http://mudcu.be/piano/)
