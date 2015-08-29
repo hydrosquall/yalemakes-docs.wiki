@@ -13,7 +13,7 @@
 * [[Sculpture Form]]
 
 ###Graphical
-* [[DataViz]]
+* [[Data Visualization]]
 
 ###Content
 * [[Data Science]]
