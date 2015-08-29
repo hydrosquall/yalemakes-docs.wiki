@@ -1,12 +1,13 @@
-D3
-Visage
-Plot.ly
-Flotcharts
-Anychart (Sparklines)
+- D3 Custom builds
+- Visual.ly
+- Visage
+- Plot.ly
+- Flotcharts
+- Anychart (Sparklines)
 
 
-Via Ela Bednarek
-Datawrapper.de
-Silk
-Piktochart
-Plotly
+## Via Ela Bednarek (GLUU founder)
+- Datawrapper.de
+- Silk
+- Piktochart
+- Plotly
