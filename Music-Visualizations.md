@@ -11,7 +11,9 @@
 
 ##Piano Visuals
 - [MIDI Visualizer](http://mudcu.be/piano/)
+- [Central MIDI Repo](http://mudcu.be/midi-js/)
 
+http://creativejs.com/category/music/
 Rank later / 
 To test
 - [Codepen Example](http://codepen.io/soulwire/pen/Dscga)
