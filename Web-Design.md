@@ -5,6 +5,7 @@ Collections of bootstrappy things for people to get started with
 
 ##Bootstrappy
 - [getTemplate](http://www.gettemplate.com/)
+- [HTML5 Template](http://html5layouts.com/)
 - Blacktie
 
 ##General Collections
