@@ -2,6 +2,7 @@
 * [[Home]]
 * [[Feedback]]
 * [[Creativity Engines]]
+* [[Contribution Guidelines]]
 
 ##Links
 ###Music
