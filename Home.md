@@ -19,9 +19,11 @@
 
 ###Web Scraping
 - Extract datapoints from image: [Digitizer](http://arohatgi.info/WebPlotDigitizer/)
-
+- Demo scrape online in a [fiddle](http://www.datafiddle.net/)
+ 
 ###Web Design
 - HTMLDog
 
 ###Web Development
 - Sparky Tutorial
+- Sandboxes (jsfiddle, codepen, etc)
