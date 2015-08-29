@@ -1,8 +1,12 @@
 
-#Online Toys
-[Circle of Chords Synth](http://roadtolarissa.com/synth/)
-Drum-Pad (ask Alex)
+##Physical
+- Makey Banana Keyboard
+- [Compose Yourself](http://composeyourself.thinkfun.com/home)
 
-HookTheory
+##Online Toys
+- [Circle of Chords Synth](http://roadtolarissa.com/synth/)
+- Drum-Pad (ask Alex)
+
+- HookTheory
 
 // Add links Megan posted from earlier workshop
