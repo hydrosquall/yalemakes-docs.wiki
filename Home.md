@@ -1,6 +1,8 @@
-#Workshops
+#Links Holding Area
 
 (Decide whether to keep this in wiki form or break into markdown format)
+
+[Good Wiki Examples](https://www.quora.com/What-are-some-examples-of-very-well-made-GitHub-wiki-pages-for-open-source-projects)
 
 ##Topics
 
