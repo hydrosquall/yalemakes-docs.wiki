@@ -5,6 +5,9 @@
 - [WaveSurfer](http://wavesurfer-js.org/)
 - [Do aDive](http://do.adive.in/music/)
 
+##WebGL
+- [Bouncing Cube](http://srchea.com/apps/sound-visualizer-web-audio-api-webgl/)
+
 ##Piano Visuals
 -[MIDI Visualizer](http://mudcu.be/piano/)
 
