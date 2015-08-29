@@ -18,7 +18,4 @@
 * [[Web Design]]
 * [[Coming Soon]]
 
-##Tutorials
-* [[Web Design]]
-
 ##Gallery
