@@ -14,6 +14,7 @@ To test
 
 ##Desktop
 - Processing
+- MusicMachine - from Tufte Workshop [Rite of Spring](http://www.musanim.com/) 
 
 ##Video Editors
 - Adobe AfterEffects (For Music Videos)
