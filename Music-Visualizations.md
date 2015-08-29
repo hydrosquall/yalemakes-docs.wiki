@@ -4,16 +4,18 @@
 - [Ridiculous: ApexVJ](http://www.arcticstartup.com/article/visualize-your-music-online-with-apexvj)
 - [WaveSurfer](http://wavesurfer-js.org/)
 - [Do aDive](http://do.adive.in/music/)
+- [Sphere Thing- Polysonic](http://eddietree.github.io/polysonic/)
 
 ##WebGL
 - [Bouncing Cube](http://srchea.com/apps/sound-visualizer-web-audio-api-webgl/)
 
 ##Piano Visuals
--[MIDI Visualizer](http://mudcu.be/piano/)
+- [MIDI Visualizer](http://mudcu.be/piano/)
 
 Rank later / 
 To test
 - [Codepen Example](http://codepen.io/soulwire/pen/Dscga)
+
 
 ##Desktop
 - Processing
@@ -25,8 +27,7 @@ To test
 ##StackOverflowSources
 - [HTML5 Visualizer?](http://stackoverflow.com/questions/3351147/html5-audio-visualizer)
 
-
 ##Writing
 Music Viz [History](http://www.ethanhein.com/wp/2011/visualizing-music/)
-
+Tableau Music History Journalism (Also see Tufte History Chart) [](http://www.jewelloree.com/2014/03/24/pop-viz-what-music-matters-most-to-kexp/)
 do for dataviz workshop later
