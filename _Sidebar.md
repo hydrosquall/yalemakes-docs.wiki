@@ -14,6 +14,9 @@
 ###Graphical
 * [[DataViz]]
 
+###Content
+* [[Data Science]]
+
 ##Tutorials
 * [[Web Design]]
 * [[Coming Soon]]
