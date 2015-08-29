@@ -21,4 +21,8 @@ To test
 ##StackOverflowSources
 - [HTML5 Visualizer?](http://stackoverflow.com/questions/3351147/html5-audio-visualizer)
 
+
+##Writing
+Music Viz [History](http://www.ethanhein.com/wp/2011/visualizing-music/)
+
 do for dataviz workshop later
