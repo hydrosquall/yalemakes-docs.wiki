@@ -20,6 +20,7 @@
 
 ##Tutorials
 * [[Web Design]]
+* [[HCD Design]]
 * [[Coming Soon]]
 
 ##Gallery
