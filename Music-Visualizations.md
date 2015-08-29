@@ -5,6 +5,9 @@
 - [WaveSurfer](http://wavesurfer-js.org/)
 - [Do aDive](http://do.adive.in/music/)
 
+##Piano Visuals
+-[MIDI Visualizer](http://mudcu.be/piano/)
+
 Rank later / 
 To test
 - [Codepen Example](http://codepen.io/soulwire/pen/Dscga)
