@@ -1,10 +1,9 @@
-#Overview
+##Overview
 * [[Home]]
 * [[Feedback]]
 * [[Creativity Engines]]
 
 ##Links
-
 ###Music
 * [[Music Visualizations]]
 * [[Music Composers]]
@@ -15,7 +14,11 @@
 ###Graphical
 * [[DataViz]]
 
-**Tutorials**
+##Tutorials
+* [[Web Design]]
+* [[Coming Soon]]
+
+##Tutorials
 * [[Web Design]]
 
-* [[Coming Soon]]
+##Gallery
