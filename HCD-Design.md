@@ -1,0 +1,2 @@
+- [NovoED Course with IDEO](https://novoed.com/hcd-acumen)
+- [Design for America Handbook](http://designforamerica.com/dfa-process-guide/)
