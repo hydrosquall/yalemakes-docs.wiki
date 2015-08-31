@@ -1,5 +1,6 @@
 ##Explanatory Tools
 - D3 Custom
+- D3 [Pieces](http://nvd3.org/)
 - Vega [Systems Library](http://vega.github.io/)
 - Vega [Examples](http://vega.github.io/vega-editor/)
 
