@@ -16,6 +16,7 @@ SQL Queries (Code School Link)
 - Socrata
 - data.gov
 - Using gists
+- UK [EconData](http://www.economicsnetwork.ac.uk/links/data_free)
 ####Tools
 - RAW (via Megan)
 
