@@ -3,6 +3,7 @@
 * [[Feedback]]
 * [[Creativity Engines]]
 * [[Contribution Guidelines]]
+* [[Admin Tools]]
 
 ##Links
 
