@@ -17,6 +17,7 @@ SQL Queries (Code School Link)
 - data.gov
 - Using gists
 - UK [EconData](http://www.economicsnetwork.ac.uk/links/data_free)
+- [Quandl](https://www.quandl.com/search?tags=[%22Energy%22]) with API
 ####Tools
 - RAW (via Megan)
 
