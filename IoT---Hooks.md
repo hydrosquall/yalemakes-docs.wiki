@@ -5,7 +5,7 @@
 - Numerous
 - Custom Webooks
 - Zapier
-- Blip.io
+- Bip.io
 
 
 ##Texting
