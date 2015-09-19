@@ -1,3 +1,6 @@
+##Guidebooks
+- Data and [Design](https://infoactive.co/data-design/part01.html)
+
 ##Explanatory Tools
 - D3 Custom
 - D3 [Pieces](http://nvd3.org/)
