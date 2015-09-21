@@ -6,6 +6,8 @@
 - D3 [Pieces](http://nvd3.org/)
 - Vega [Systems Library](http://vega.github.io/)
 - Vega [Examples](http://vega.github.io/vega-editor/)
+- Tributary Prototyping: http://tributary.io/
+- Beaker io demo
 
 ##Exploratory Dataviz
 - ggplot2 for R
