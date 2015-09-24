@@ -20,6 +20,8 @@ SQL Queries (Code School Link)
 - Using gists
 - UK [EconData](http://www.economicsnetwork.ac.uk/links/data_free)
 - [Quandl](https://www.quandl.com/search?tags=[%22Energy%22]) with API
+- [Portals](http://dataportals.org/)
+- Awesome [ROUNDUP](http://blog.visme.co/data-visualization/)
 ####Tools
 - RAW (via Megan)
 
