@@ -4,6 +4,8 @@ Also see Yale [Datascience](http://yaledatascience.github.io/)
 Fusiontables
 
 Visage
+##Statistics
+- Statistics for [Hackers](https://speakerdeck.com/jakevdp/statistics-for-hackers)
 
 ##Readings
 [School of Data Handbook](https://datapatterns.readthedocs.org/en/latest/index.html)
