@@ -9,6 +9,12 @@
 - Tributary Prototyping: http://tributary.io/
 - Beaker io demo
 
+
+## Misc
+- [Flowchart JS](http://adrai.github.io/flowchart.js/)
+- Contextualize [Gitualize](http://gitualize.com/#/)
+- Cloudstitch D3 [Viz](http://www.cloudstitch.com/project-templates/florida-map)
+
 ##Exploratory Dataviz
 - ggplot2 for R
 - Tableau
