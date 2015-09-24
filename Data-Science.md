@@ -26,3 +26,4 @@ SQL Queries (Code School Link)
 ###Web Scraping
 - Extract datapoints from image: [Digitizer](http://arohatgi.info/WebPlotDigitizer/)
 - Demo scrape online in a [fiddle](http://www.datafiddle.net/)
+- Course for profit [scraping](https://www.udemy.com/learn-web-scraping-in-minutes/learn/#/)
