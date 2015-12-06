@@ -25,6 +25,7 @@
 * [[Data Science]]
 * [[Product]]
 * [[Big Data Blogs]]
+* [[Tableau Etc]]
 
 ##Tutorials
 * [[Web Design]]
