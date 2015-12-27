@@ -10,6 +10,8 @@
 ###Tech
 * [[Web Development]]
 * [[IoT / Hooks]]
+* [[Regex]]
+* [[Databases]]
 
 ###Physical
 * [[Sculpture Form]]
