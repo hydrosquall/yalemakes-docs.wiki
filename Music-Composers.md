@@ -1,4 +1,6 @@
+## Notational:
 
+- [Vexflow](http://www.vexflow.com/)
 ##Physical
 - Makey Banana Keyboard
 - [Compose Yourself](http://composeyourself.thinkfun.com/home)
