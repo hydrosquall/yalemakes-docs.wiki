@@ -8,6 +8,7 @@
 ##Links
 ###Data
 * [[Data Analyst]]
+* [[Data Tutorials]]
 
 ###Tech
 * [[Web Development]]
