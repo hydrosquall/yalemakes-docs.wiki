@@ -1,4 +1,3 @@
-
 # Courses
 - Edward Tufte's Books
 - CSE512 DataViz: http://courses.cs.washington.edu/courses/cse512/15sp/
@@ -27,3 +26,24 @@
 * [RayLi](http://rayli.net/blog/articles/)
 * Metrocosm
 * 538
+
+# Data Sources
+- Quandl
+- DTAB https://dtab.io/
+
+
+#Tuts
+- Dataquest
+- Datacamp
+- Booz Allen Learn Datasci
+
+# Meetingnotes
+- Worklife
+- Solid meetings
+- Opp io
+- Workflowy
+
+# Newsletters
+- Web Tools Weekly
+- Hacker Newsletter
+- HTML5 Weekly
