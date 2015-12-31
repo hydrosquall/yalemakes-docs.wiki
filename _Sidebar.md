@@ -7,7 +7,8 @@
 
 ##Links
 ###Data
-*[[Data Analyst]]
+* [[Data Analyst]]
+
 ###Tech
 * [[Web Development]]
 * [[IoT / Hooks]]
