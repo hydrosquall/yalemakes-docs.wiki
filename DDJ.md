@@ -5,7 +5,7 @@
 - [NYT 2013](http://www.nytimes.com/newsgraphics/2013/12/30/year-in-interactive-storytelling/)
 - NYT Interactive [Overview](http://futurenytimes.org/reviews/interactive-storytelling/)
 
-GitHub, The New York Times GitHub
+
 Poynter, Explore the Makings of [Interactive Journalism](http://www.poynter.org/how-tos/writing/234648/explore-the-makings-of-interactive-journalism/)
 Forbes, The New York Times GitHub]
 Source, How We Made Snow Fall
@@ -29,3 +29,9 @@ Source, How We Made Snow Fall
 - Carbon Calculator (Ryan)
 - Carbon Calculator (Twitter)
 - Fall [Foliage](https://www.washingtonpost.com/news/wonk/wp/2015/09/25/how-to-see-america-at-its-most-beautiful-this-fall/)
+- [From Eye Candy to Efficiency](http://news.nationalgeographic.com/2015/09/150922-data-points-visualization-eye-candy-efficiency/)
+
+## Top Resources
+- Scotch 
+- Static site generator [here](https://staticsitegenerators.net/)
+- Startup Stash
