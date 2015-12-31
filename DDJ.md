@@ -22,6 +22,7 @@ Source, How We Made Snow Fall
 ## Tutorials
 - [Naelshiab](http://naelshiab.com/tutorial-how-to-code-a-robot-reporter/)
 - Vizme [Beginner's Guide to Stories in Numbers](http://blog.visme.co/data-visualization/)
+- Nieman Lab
 
 ## Hubs
 - [24 Pull Requests](http://www.poynter.org/news/media-innovation/389914/24-pull-requests-the-journalism-edition)
