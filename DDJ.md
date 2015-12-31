@@ -31,6 +31,11 @@ Source, How We Made Snow Fall
 - Fall [Foliage](https://www.washingtonpost.com/news/wonk/wp/2015/09/25/how-to-see-america-at-its-most-beautiful-this-fall/)
 - [From Eye Candy to Efficiency](http://news.nationalgeographic.com/2015/09/150922-data-points-visualization-eye-candy-efficiency/)
 
+## Flagship
+- Stuff from Alberto Cairo Course
+- [Snowfall](https://source.opennews.org/en-US/articles/how-we-made-snow-fall/)
+- [WW2 Viz](http://www.fallen.io/ww2/)
+
 ## Top Resources
 - Scotch 
 - Static site generator [here](https://staticsitegenerators.net/)
