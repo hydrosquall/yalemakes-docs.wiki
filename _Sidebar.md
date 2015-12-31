@@ -6,7 +6,8 @@
 * [[Admin Tools]]
 
 ##Links
-
+###Data
+*[[Data Analyst]]
 ###Tech
 * [[Web Development]]
 * [[IoT / Hooks]]
