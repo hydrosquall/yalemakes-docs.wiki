@@ -11,12 +11,13 @@ Forbes, The New York Times GitHub]
 Source, How We Made Snow Fall
 
 ## Repos
-- [Huffington Post]
-- [Buzzfeed]
-- [Time Magazine]
-- [NYTimes]
-- [NYTimes Dev]
-- [538]
+- [Huffington Post](https://github.com/huffpostdata)
+- [Buzzfeed](https://github.com/BuzzFeedNews)
+- [Time Magazine](https://github.com/TimeMagazine/)
+- [NYTimes](https://github.com/NYTimes)
+- [NYTimes Dev](https://github.com/newsdev)
+- [538](https://github.com/fivethirtyeight)
+- [Quartz](https://github.com/Quartz)
 
 ## Tutorials
 - [Naelshiab](http://naelshiab.com/tutorial-how-to-code-a-robot-reporter/)
