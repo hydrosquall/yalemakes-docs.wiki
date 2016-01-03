@@ -22,6 +22,10 @@ SQL Queries (Code School Link)
 - [Quandl](https://www.quandl.com/search?tags=[%22Energy%22]) with API
 - [Portals](http://dataportals.org/)
 - Awesome [ROUNDUP](http://blog.visme.co/data-visualization/)
+- [Data Sci Weekly Datasets](http://www.datascienceweekly.org/data-science-resources/data-science-datasets)
+- [Awesome Public Datasets Repo](#) See campusdata thread
+- Sources from UnHackathon
+
 ####Tools
 - RAW (via Megan)
 
