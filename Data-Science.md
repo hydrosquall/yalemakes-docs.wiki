@@ -25,6 +25,7 @@ SQL Queries (Code School Link)
 - [Data Sci Weekly Datasets](http://www.datascienceweekly.org/data-science-resources/data-science-datasets)
 - [Awesome Public Datasets Repo](#) See campusdata thread
 - Sources from UnHackathon
+- [Star Wars API](http://swapi.co/)
 
 ####Tools
 - RAW (via Megan)
