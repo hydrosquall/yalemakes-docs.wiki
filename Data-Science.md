@@ -35,5 +35,12 @@ SQL Queries (Code School Link)
 - Demo scrape online in a [fiddle](http://www.datafiddle.net/)
 - Course for profit [scraping](https://www.udemy.com/learn-web-scraping-in-minutes/learn/#/)
 
+### Scrape
+- Import IO
+- Kimono
+- Parsehub
+- Portia? http://scrapinghub.com/platform/
+- Beautifulsoup
+
 ###Data Journalism
 - [Google Course](https://newslab.withgoogle.com/experiments)
