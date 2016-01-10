@@ -26,6 +26,7 @@ SQL Queries (Code School Link)
 - [Awesome Public Datasets Repo](#) See campusdata thread
 - Sources from UnHackathon
 - [Star Wars API](http://swapi.co/)
+- Yale British Art Gallery [Get All Results here](http://collections.britishart.yale.edu/vufind/Search/Results?join=AND&lookfor0%5B%5D=&type0%5B%5D=allfields&bool0%5B%5D=AND&lookfor1%5B%5D=&type1%5B%5D=title&bool1%5B%5D=AND&lookfor2%5B%5D=&type2%5B%5D=auth_author&bool2%5B%5D=AND&lookfor3%5B%5D=&type3%5B%5D=earliestDate&bool3%5B%5D=AND&lookfor4%5B%5D=&type4%5B%5D=topic&bool4%5B%5D=AND&lookfor5%5B%5D=&type5%5B%5D=geographic&bool5%5B%5D=AND)
 
 ####Tools
 - RAW (via Megan)
