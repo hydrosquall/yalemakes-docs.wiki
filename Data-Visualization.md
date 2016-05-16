@@ -1,3 +1,8 @@
+## Full Courses
+- [Stanford](https://graphics.stanford.edu/wikis/cs448b-12-fall)
+- [UWashington](http://courses.cs.washington.edu/courses/cse512/14wi/)
+- [Lynn Cherney Miami](https://arnicas.github.io/interactive-vis-course/)
+
 ##Guidebooks
 - Data and [Design](https://infoactive.co/data-design/part01.html)
 
