@@ -1,3 +1,8 @@
+## Text sync demo
+
+- Fantastic Speech (bible): [here](http://johndyer.name/html5-audio-karoke-a-javascript-audio-text-aligner/)
+- GitHub link [with CMU SPHINX](https://github.com/johndyer/audiosync)
+
 ## Beat Syncing
 
 - [Audio Reactive Visuals post](https://www.airtightinteractive.com/2013/10/making-audio-reactive-visuals/)
@@ -7,6 +12,7 @@
 - [Detailed Sound Audio Tutorials](http://middleearmedia.com/timed-rhythms-with-web-audio-api-and-javascript/)
 
 ## In Context
+- [AI Music Demos](https://aiexperiments.withgoogle.com/)
 - [GIF DanceParty](http://creativejs.com/2013/08/gif-dance-party-yes-really/)
 
 ##Javascript (Browser Based)
