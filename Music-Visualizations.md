@@ -1,3 +1,11 @@
+## Beat Syncing
+
+- [Audio Reactive Visuals post](https://www.airtightinteractive.com/2013/10/making-audio-reactive-visuals/)
+- [JS Timers on SO](http://stackoverflow.com/questions/8333981/how-do-you-sync-javascript-animations-with-the-tempo-of-a-song-without-building)
+- [Audio Analysis Demo](https://www.airtightinteractive.com/demos/js/uberviz/audioanalysis/)
+- [HowlerJS](http://goldfirestudios.com/blog/104/howler.js-Modern-Web-Audio-Javascript-Library)
+- [Detailed Sound Audio Tutorials](http://middleearmedia.com/timed-rhythms-with-web-audio-api-and-javascript/)
+
 ## In Context
 - [GIF DanceParty](http://creativejs.com/2013/08/gif-dance-party-yes-really/)
 
