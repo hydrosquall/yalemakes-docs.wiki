@@ -1,4 +1,4 @@
-##Under Construction
+## Under Construction
 
 (Decide whether to keep this in wiki form or break into markdown format)
 
@@ -6,16 +6,16 @@
 
 KPCB [Design in Tech Report 2015](http://www.kpcb.com/blog/design-in-tech-report-2015)
 
-##Topics
+## Topics
 
-###Design Foundations
+### Design Foundations
 
 - Color Theory Joseph Albers
 - Links to courses 
 
-###Web Design
+### Web Design
 - HTMLDog
 
-###Web Development
+### Web Development
 - Sparky Tutorial
-- Sandboxes (jsfiddle, codepen, etc)
+- Sandboxes (jsfiddle, codepen, etc, thimble mozilla, jsperf)
